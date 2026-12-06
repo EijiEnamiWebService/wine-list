@@ -1,0 +1,2137 @@
+{
+  "version": 1,
+  "records": [
+    {
+      "id": "jazz-2026-12-06",
+      "date": "2026-12-06",
+      "venue": "DOLPHY",
+      "title": "",
+      "ensemble": "カルテット",
+      "summary": "優しいアルトとギター、渋いベース。ドラムはパワー系、全体のまとまりは今ひとつ。",
+      "venue_note": "居心地・編成が好み。",
+      "players": [
+        {
+          "name": "古野光昭",
+          "instrument": "b",
+          "status": "出演",
+          "note": "渋い演奏"
+        },
+        {
+          "name": "加納奈実",
+          "instrument": "as",
+          "status": "出演",
+          "note": "優しい響き"
+        },
+        {
+          "name": "大儀見海",
+          "instrument": "ds",
+          "status": "出演",
+          "note": "パワー系か"
+        },
+        {
+          "name": "阿部大輔",
+          "instrument": "gt",
+          "status": "出演",
+          "note": "心地よい音色"
+        },
+        {
+          "name": "石井彰",
+          "instrument": "p",
+          "status": "欠席",
+          "note": ""
+        }
+      ],
+      "songs": [
+        {
+          "title": "xxx ラプソディ",
+          "original": "xxx ラプソディ",
+          "note": "",
+          "uncertain": true
+        },
+        {
+          "title": "星に願いを",
+          "original": "星に願いを",
+          "note": "星に願いを as+gt",
+          "uncertain": false
+        },
+        {
+          "title": "デューク",
+          "original": "デューク",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "ハロー　ライオネルリッチー",
+          "original": "ハロー　ライオネルリッチー",
+          "note": "",
+          "uncertain": false
+        }
+      ],
+      "tags": [],
+      "cost": "",
+      "raw": "2026.12.6 野毛DOLPHY\n古野光昭(b) / 加納奈実(as)大儀見海(ds) 阿部大輔 (gt)\n石井彰(p)休み\n\n\n\n今日は日曜日のライブをゆっくり聴きにDOLPHYまで来ました。\n先日来訪して箱の感じや居心地が良く、出演メンバーの編成も好みのことが多く、これからも何度かお邪魔することになりそうです🎷\n\n\nasの優しい響きと心地よい音色のgtに癒される\n\n\ndrはパワー系か、bsは渋い演奏だが全体のバランスとまとまりが今ひとつ…\n\n\nxxx ラプソディ\nラテン調のゆったりした曲\n怪しげな雰囲気で始まるベースのロングソロから\n\n\n星に願いを as+gt \nデューク\nハロー　ライオネルリッチー"
+    },
+    {
+      "id": "jazz-2026-11-25",
+      "date": "2026-11-25",
+      "venue": "DOLPHY",
+      "title": "",
+      "ensemble": "カルテット",
+      "summary": "力強いアンサンブル、美しい旋律と熱いソロ。",
+      "venue_note": "初訪問。マスターと会話、きのこピザが絶品。",
+      "players": [
+        {
+          "name": "守谷美由貴",
+          "instrument": "as",
+          "status": "出演",
+          "note": ""
+        },
+        {
+          "name": "山田貴子",
+          "instrument": "p",
+          "status": "出演",
+          "note": "美しくも力強いピアノ"
+        },
+        {
+          "name": "吉峯勇二郎",
+          "instrument": "b",
+          "status": "出演",
+          "note": "うねり響き回るベースライン"
+        },
+        {
+          "name": "今泉総之輔",
+          "instrument": "ds",
+          "status": "出演",
+          "note": ""
+        }
+      ],
+      "songs": [
+        {
+          "title": "ハーベストムーン",
+          "original": "ハーベストムーン",
+          "note": "1st setはベースソロから続く旋律に乗せて分厚く力強い演奏のハーベストムーン",
+          "uncertain": false
+        },
+        {
+          "title": "クラウディスカイ",
+          "original": "クラウディスカイ",
+          "note": "美しい旋律から始まり徐々に激しくなるもしっかり聴かせてくれるクラウディスカイ",
+          "uncertain": false
+        },
+        {
+          "title": "雲間の光",
+          "original": "雲間の光",
+          "note": "静かな明るさから光に向かって登っていくような雲間の光",
+          "uncertain": false
+        },
+        {
+          "title": "エバーチェンジング",
+          "original": "エバーチェンジング",
+          "note": "溶けそうな気だるさを感じる始まり気づくと熱い演奏になるエバーチェンジング",
+          "uncertain": false
+        },
+        {
+          "title": "ミスティックバード",
+          "original": "ミスティックバード",
+          "note": "美しく神秘的なイントロから始まり浮遊感のあるテーマから熱いソロ🎷🎹から一気にエンディングへとなだれ込んだミスティックバード",
+          "uncertain": false
+        },
+        {
+          "title": "メランコリーマリー",
+          "original": "メランコリーマリー",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "タイムリメンバー",
+          "original": "タイムリメンバー",
+          "note": "タイムリメンバー　ビルエバンス　美しくも力強いピアノ、うねり響き回るベースライン",
+          "uncertain": false
+        },
+        {
+          "title": "エンドレスビギニングデイ",
+          "original": "エンドレスビギニングデイ",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "コンタクト",
+          "original": "コンタクト",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "リトルルー",
+          "original": "リトルルー",
+          "note": "リトルルー　ソニーロリンズ",
+          "uncertain": false
+        }
+      ],
+      "tags": [],
+      "cost": "",
+      "raw": "2026.11.25 野毛DOLPHY\n守谷美由貴(as)カルテット\n山田貴子(p)吉峯勇二郎(b)今泉総之輔(ds)\n\n久しぶりのライブハウス、今日は野毛のDOLPHYに初来訪。早めに着いたら1人だったのでマスターとたっぷりお話しさせていただきました。\nお店はステージに相対して年季の入ったテーブルとサイドにカウンターが並ぶタイプ。開演前にいただいた、きのこピザは絶品🍕\n\n\n1st setはベースソロから続く旋律に乗せて分厚く力強い演奏のハーベストムーン\n美しい旋律から始まり徐々に激しくなるもしっかり聴かせてくれるクラウディスカイ\n静かな明るさから光に向かって登っていくような雲間の光　\n溶けそうな気だるさを感じる始まり気づくと熱い演奏になるエバーチェンジング\n美しく神秘的なイントロから始まり浮遊感のあるテーマから熱いソロ🎷🎹から一気にエンディングへとなだれ込んだミスティックバード\n1stだけで5曲たっぷり1時間の熱演でした♬\n\n\nメランコリーマリー\nタイムリメンバー　ビルエバンス　美しくも力強いピアノ、うねり響き回るベースライン\nエンドレスビギニングデイ　\nコンタクト\nリトルルー　ソニーロリンズ\n良さを陳腐な言葉で表現すると、力強いアンサンブル"
+    },
+    {
+      "id": "jazz-2026-11-21",
+      "date": "2026-11-21",
+      "venue": "調布祭 Jazz研",
+      "title": "",
+      "ensemble": "",
+      "summary": "学生の荒削りでエネルギッシュな演奏。Footprintsが最高。",
+      "venue_note": "",
+      "players": [
+        {
+          "name": "氏名不明",
+          "instrument": "sax",
+          "status": "出演",
+          "note": "音色のコントロールが抜群、気合の入ったソロ"
+        }
+      ],
+      "songs": [
+        {
+          "title": "Footprints",
+          "original": "Footprints",
+          "note": "なかでも非常に良かったの何度も出ていたサックスの子で、音色のコントロールが抜群で安心して浸っていられる。最後自分のお気に入りのFootprintsの演奏では気合の入ったソロを聴かせてくれました。最高。",
+          "uncertain": false
+        }
+      ],
+      "tags": [],
+      "cost": "",
+      "raw": "2026.11.21 調布祭Jazz研\n母校のサークル後輩の所に顔を出し、そのあとは毎年訪れているジャズ研の会場へ。\n若い学生たちの荒削りでエネルギッシュな演奏も聞き応えがあります。\nなかでも非常に良かったの何度も出ていたサックスの子で、音色のコントロールが抜群で安心して浸っていられる。最後自分のお気に入りのFootprintsの演奏では気合の入ったソロを聴かせてくれました。最高。"
+    },
+    {
+      "id": "jazz-2026-09-18",
+      "date": "2026-09-18",
+      "venue": "Ivy",
+      "title": "",
+      "ensemble": "デュオ",
+      "summary": "デュオのシンプルな音の美しさ。",
+      "venue_note": "小さな店、ピアノに手が届きそうな近さ。",
+      "players": [
+        {
+          "name": "西田純子",
+          "instrument": "p",
+          "status": "出演",
+          "note": ""
+        },
+        {
+          "name": "小林宏之",
+          "instrument": "gt",
+          "status": "出演",
+          "note": ""
+        }
+      ],
+      "songs": [],
+      "tags": [],
+      "cost": "",
+      "raw": "2026.9.18町田Ivy\n西田純子 Pf　小林宏之 gt\n\n何度かお邪魔させていただいているピアノの西田さんからのお誘いを受け、連休前の寛ぎに町田のIvyへ\n小さなJazz barで、カウンターからはピアノに手が届きそうな近さ🎹\nお家にお呼ばれしたようなプライベートライブ感たっぷりのライブでした♪\n今回はpfとgtのDuo。いつも小さな編成のライブにはあまり行かないのですが、シンプルな音の美しさを感じられてこれもまた良いですね。"
+    },
+    {
+      "id": "jazz-2026-09-04",
+      "date": "2026-09-04",
+      "venue": "酔いどれ伯爵",
+      "title": "",
+      "ensemble": "カルテット",
+      "summary": "7拍子の格好良さ、Spainの渾身の演奏。",
+      "venue_note": "",
+      "players": [
+        {
+          "name": "牧かおる",
+          "instrument": "vo",
+          "status": "出演",
+          "note": "優しさと芯の通った歌声"
+        },
+        {
+          "name": "平山惠勇",
+          "instrument": "ds",
+          "status": "出演",
+          "note": "堅牢感、熱いドラムソロ"
+        },
+        {
+          "name": "森内麗香",
+          "instrument": "p",
+          "status": "出演",
+          "note": "美しい響き、難しいリズムも楽しそう"
+        },
+        {
+          "name": "グレッグリー",
+          "instrument": "b",
+          "status": "出演",
+          "note": "渋格好いいソロ"
+        }
+      ],
+      "songs": [
+        {
+          "title": "Armando’s Rhumba",
+          "original": "Armando’s Rhumba",
+          "note": "3人の力強い演奏のArmando’s Rhumbaでスタート。堅牢感あるドラムが心地良い演奏です。",
+          "uncertain": false
+        },
+        {
+          "title": "Vivo Sonhando",
+          "original": "Vivo Sonhando",
+          "note": "Vivo Sonhando ボサノバ　dreamer イリアスjobin",
+          "uncertain": false
+        },
+        {
+          "title": "dreamer",
+          "original": "dreamer",
+          "note": "Vivo Sonhando ボサノバ　dreamer イリアスjobin",
+          "uncertain": false
+        },
+        {
+          "title": "misty",
+          "original": "misty",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "All the things you are",
+          "original": "All the things you are",
+          "note": "All the things you are ベース伴奏のみでの歌が気持ち良い",
+          "uncertain": false
+        },
+        {
+          "title": "The Days of Wine and Roses",
+          "original": "The Days of Wine and Roses",
+          "note": "The Days of Wine and Roses（酒とバラの日々） 3連4拍リズムが印象的",
+          "uncertain": false
+        },
+        {
+          "title": "Tombo in 7/4",
+          "original": "Tombo in 7/4",
+          "note": "Tombo in 7/4　7拍子から始まる不思議な格好良さを持つトリオ曲　難しいリズムにも楽しそうなピアノ🎹　渋格好いいベースソロ、超絶熱いドラムソロ🥁",
+          "uncertain": false
+        },
+        {
+          "title": "Whisper Not",
+          "original": "Whisper Not",
+          "note": "Whisper Not　しっとりとした歌声に酔う",
+          "uncertain": false
+        },
+        {
+          "title": "estrada di sol",
+          "original": "estrada di sol",
+          "note": "estrada di sol　暖かさの伝わってくるボサノバ",
+          "uncertain": false
+        },
+        {
+          "title": "Sophisticated Lady",
+          "original": "sofisticated lady",
+          "note": "sofisticated lady　美しい響きのピアノソロから",
+          "uncertain": false
+        },
+        {
+          "title": "孤独のダンス",
+          "original": "孤独のダンス",
+          "note": "孤独のダンス　憂いのあるラテンナンバー",
+          "uncertain": false
+        },
+        {
+          "title": "It had to be you",
+          "original": "It had to be you",
+          "note": "It had to be you 明るいスタンダード",
+          "uncertain": false
+        },
+        {
+          "title": "spain",
+          "original": "spain",
+          "note": "spain 渾身の演奏　ツーパスドラムソロ",
+          "uncertain": false
+        }
+      ],
+      "tags": [],
+      "cost": "",
+      "raw": "2026.9.4 酔いどれ伯爵\n牧かおる(vo)平山惠勇(d)森内麗香(p)グレッグリー(b) \n\n今年の2月にライブにお邪魔したvoの牧さんからお誘いいただき、今日も酔いどれへ。\n\n\n3人の力強い演奏のArmando’s Rhumbaでスタート。堅牢感あるドラムが心地良い演奏です。\n2曲目からはヴォーカルが入り、優しい中に芯が通ったような牧さんの歌声を感じます🎤\nVivo Sonhando ボサノバ　dreamer イリアスjobin\nmisty \nAll the things you are ベース伴奏のみでの歌が気持ち良い\nThe Days of Wine and Roses（酒とバラの日々） 3連4拍リズムが印象的\n\n\nTombo in 7/4　7拍子から始まる不思議な格好良さを持つトリオ曲　難しいリズムにも楽しそうなピアノ🎹　渋格好いいベースソロ、超絶熱いドラムソロ🥁\nWhisper Not　しっとりとした歌声に酔う\nestrada di sol　暖かさの伝わってくるボサノバ\nsofisticated lady　美しい響きのピアノソロから\n孤独のダンス　憂いのあるラテンナンバー\nIt had to be you 明るいスタンダード\nspain 渾身の演奏　ツーパスドラムソロ"
+    },
+    {
+      "id": "jazz-2026-08-24",
+      "date": "2026-08-24",
+      "venue": "酔いどれ伯爵",
+      "title": "",
+      "ensemble": "",
+      "summary": "複雑なリズム、トリオの熱い演奏。",
+      "venue_note": "少ない客で贅沢な時間。",
+      "players": [
+        {
+          "name": "坂本剛",
+          "instrument": "p",
+          "status": "出演",
+          "note": "美しい響き"
+        },
+        {
+          "name": "中山大輔",
+          "instrument": "b",
+          "status": "出演",
+          "note": "力強くメロディックなソロ"
+        },
+        {
+          "name": "矢藤健一郎",
+          "instrument": "ds",
+          "status": "出演",
+          "note": ""
+        },
+        {
+          "name": "茜純子",
+          "instrument": "vo",
+          "status": "出演",
+          "note": ""
+        }
+      ],
+      "songs": [
+        {
+          "title": "千夜一夜",
+          "original": "千夜一夜",
+          "note": "千夜一夜　pf坂本さんのオリジナル曲、千夜一夜でスタート。アンダーなトーンのスローな曲で、ピアノの響きが美しい。また、力強くメロディックなベースソロが心に響きました。",
+          "uncertain": false
+        },
+        {
+          "title": "Copacabana",
+          "original": "Copacabana",
+          "note": "Copacabana　アップテンポなカリビアンな曲　Vo",
+          "uncertain": false
+        },
+        {
+          "title": "Sugar",
+          "original": "Sugar",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "Rain Waltz",
+          "original": "Rain Waltz",
+          "note": "Rain Waltz は印象的なベースの繰り返しリズムでイントロが始まり、複雑なリズムパターンやイントロのリズム、また別の様々なリズムパターンが押し寄せる複雑な(マニアックな)演奏。こういう曲が聴けるのもトリオの嬉しいところ。",
+          "uncertain": false
+        },
+        {
+          "title": "Facin'up",
+          "original": "Facin'up",
+          "note": "Facin'up 明るく伸びやかな曲",
+          "uncertain": false
+        },
+        {
+          "title": "Overjoyed",
+          "original": "Overjoyed",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "Memento mores",
+          "original": "Memento mores",
+          "note": "Memento mores 精神世界を漂うような曲",
+          "uncertain": false
+        },
+        {
+          "title": "September Second",
+          "original": "September Second",
+          "note": "September Second シンプルなポップス調から徐々に徐々に厚みが増し、各パートのメロディや音が絡みながら昇っていく感覚",
+          "uncertain": false
+        },
+        {
+          "title": "レインクライマー",
+          "original": "レインクライマー",
+          "note": "レインクライマー pf坂本さんオリジナル　雨だれを思わせるピアノのイントロから激しく熱い演奏に　トリオなのにエネルギーが耳を覆い尽くす",
+          "uncertain": false
+        },
+        {
+          "title": "There Will never Be Another You",
+          "original": "There Will never Be Another You",
+          "note": "There Will never Be Another You スタンダードナンバー",
+          "uncertain": false
+        },
+        {
+          "title": "Last Tango In paris",
+          "original": "Last Tango In paris",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "Cantabile",
+          "original": "Cantabile",
+          "note": "Cantabile　スローなカントリー風のイントロからベースソロが心地良い",
+          "uncertain": false
+        }
+      ],
+      "tags": [],
+      "cost": "",
+      "raw": "2026.8.24酔いどれ伯爵\n坂本剛(p)中山大輔(b)矢藤健一郎(d)\n\n矢藤さんからトリオのお誘いを頂き、仕事終わって酔いどれに駆けつけました。今日は少ないお客さんの中で贅沢なライブに。\n\n\n千夜一夜　pf坂本さんのオリジナル曲、千夜一夜でスタート。アンダーなトーンのスローな曲で、ピアノの響きが美しい。また、力強くメロディックなベースソロが心に響きました。\nCopacabana　アップテンポなカリビアンな曲　Vo \nSugar\nRain Waltz は印象的なベースの繰り返しリズムでイントロが始まり、複雑なリズムパターンやイントロのリズム、また別の様々なリズムパターンが押し寄せる複雑な(マニアックな)演奏。こういう曲が聴けるのもトリオの嬉しいところ。\nFacin'up 明るく伸びやかな曲　\nOverjoyed\n\n\n\nMemento mores 精神世界を漂うような曲　\n\n\nvo 茜純子\nお客さんが少ないなか贅沢な時間\nSeptember Second シンプルなポップス調から徐々に徐々に厚みが増し、各パートのメロディや音が絡みながら昇っていく感覚\nレインクライマー pf坂本さんオリジナル　雨だれを思わせるピアノのイントロから激しく熱い演奏に　トリオなのにエネルギーが耳を覆い尽くす　\nThere Will never Be Another You スタンダードナンバー　\nLast Tango In paris\n\n\n\nCantabile　スローなカントリー風のイントロからベースソロが心地良い"
+    },
+    {
+      "id": "jazz-2026-08-21",
+      "date": "2026-08-21",
+      "venue": "Nica's",
+      "title": "",
+      "ensemble": "カルテット",
+      "summary": "So Tiredの怪しげな旋律と332のリズム。",
+      "venue_note": "",
+      "players": [
+        {
+          "name": "中村誠一",
+          "instrument": "ts",
+          "status": "出演",
+          "note": "ふくよかな響き、優しい音"
+        },
+        {
+          "name": "吉岡秀晃",
+          "instrument": "p",
+          "status": "出演",
+          "note": ""
+        },
+        {
+          "name": "清水昭好",
+          "instrument": "b",
+          "status": "出演",
+          "note": ""
+        },
+        {
+          "name": "高橋徹",
+          "instrument": "ds",
+          "status": "出演",
+          "note": ""
+        }
+      ],
+      "songs": [
+        {
+          "title": "soon",
+          "original": "soon",
+          "note": "soon george garshwin ガーシュウィンの元気なスタンダードナンバーから",
+          "uncertain": false
+        },
+        {
+          "title": "red beans",
+          "original": "red beans",
+          "note": "red beans 少し可笑しくも楽しげな曲",
+          "uncertain": false
+        },
+        {
+          "title": "easy living",
+          "original": "easy living",
+          "note": "easy living 優しいtsの音に浸るバラード、pfソロではアップテンポ",
+          "uncertain": false
+        },
+        {
+          "title": "so tired",
+          "original": "so tired",
+          "note": "so tired ABjazz messenger 昔からよく聴いている一曲、怪しげなメロディと332のリズムが心にハマる",
+          "uncertain": false
+        },
+        {
+          "title": "山河",
+          "original": "山河",
+          "note": "山河　オリジナル　3連4拍の格好いい曲",
+          "uncertain": false
+        },
+        {
+          "title": "duck bill",
+          "original": "duck bill",
+          "note": "duck bill カモノハシ　アップテンポで楽しげなナンバー",
+          "uncertain": false
+        }
+      ],
+      "tags": [],
+      "cost": "",
+      "raw": "2026.8.21 町田Nica’s\n中村誠一(ts)、吉岡秀晃(p)、清水昭好(b)、高橋徹(ds)\n\n今日は久々の町田Nica’s\n入店するとちょうどリハーサルで、期待が高まります。\n今日は自分としては久しぶりのtsのquartetで、いつもとは違う曲を聴けそうなのも楽しみです。\n\n\nsoon george garshwin ガーシュウィンの元気なスタンダードナンバーから\nred beans 少し可笑しくも楽しげな曲\nハイテンポ\neasy living 優しいtsの音に浸るバラード、pfソロではアップテンポ\nso tired ABjazz messenger 昔からよく聴いている一曲、怪しげなメロディと332のリズムが心にハマる\n\n\n2ndの入りのファンクナンバー、熱い演奏で2ndセット開始\ntsのふくよかな響きを聴かせる\n山河　オリジナル　3連4拍の格好いい曲\n\n\nduck bill カモノハシ　アップテンポで楽しげなナンバー"
+    },
+    {
+      "id": "jazz-2026-08-11",
+      "date": "2026-08-11",
+      "venue": "上町63",
+      "title": "",
+      "ensemble": "デュオ",
+      "summary": "変拍子・無拍子、草原のような広がり、内省的な表現。",
+      "venue_note": "和風の店内、心地よい空間。",
+      "players": [
+        {
+          "name": "布施音人",
+          "instrument": "p",
+          "status": "出演",
+          "note": ""
+        },
+        {
+          "name": "落合康介",
+          "instrument": "b",
+          "status": "出演",
+          "note": "切ない歌うソロ、高速ライン、弓の音色"
+        }
+      ],
+      "songs": [
+        {
+          "title": "snowy egret",
+          "original": "snowy egret",
+          "note": "1. snowy egret 渋いトーンのバラードで曲調が何度も変化する。綺麗な一曲。",
+          "uncertain": false
+        },
+        {
+          "title": "third",
+          "original": "third",
+          "note": "2. thirdアンダーなトーンの中に綺麗めの旋律が光る",
+          "uncertain": false
+        },
+        {
+          "title": "railway",
+          "original": "railway",
+          "note": "3. railway広がりのある明るい曲",
+          "uncertain": false
+        },
+        {
+          "title": "folks on the hill",
+          "original": "folks on the hill",
+          "note": "4. folks on the hill スローテンポなバラード　切ない気持ちをベースが歌い上げるようなソロ",
+          "uncertain": false
+        },
+        {
+          "title": "マジョリカ",
+          "original": "マジョリカ",
+          "note": "渋いトーンで抑えめのメロディラインやアンダーな響き、変拍子や無拍子、曲調の変化などを織り交ぜながら、草原のような広がりや精神的な表現を感じる演奏などが続き、1stラストはアップテンポに転じて無拍子のユニゾンのイントロからそのまま双方ソロをぶつけ合うような演奏からのブレークや、ざわつくピアノとそれに裏から合わせる高速ベースラインなど聴きどころ溢れるマジョリカで締め。\n5. マジョリカ　無拍子の合わせのイントロからそのまま双方ソロのような様相からのブレーク　ざわつくピアノとそれに合わせる高速ベースライン",
+          "uncertain": false
+        },
+        {
+          "title": "サンサーラ",
+          "original": "サンサーラ",
+          "note": "7. サンサーラ感覚を音として表現するような曲",
+          "uncertain": false
+        },
+        {
+          "title": "once around the monolith",
+          "original": "once around the monolith",
+          "note": "8. once around the monolith 怪しげなメロディの繰り返しからなるイントロからそのまま曲が進む　２つの絡み合わないリズムが最後徐々に整い、",
+          "uncertain": false
+        },
+        {
+          "title": "estafe 夏",
+          "original": "estafe 夏",
+          "note": "9. estafe 夏 弓の背ではじく特徴的な音から始まるベースイントロ　両舷弾きの音色が心地良い草原的な広がりから激しさを経て内省的な表現に",
+          "uncertain": false
+        }
+      ],
+      "tags": [],
+      "cost": "",
+      "raw": "2026.8.11 上町63\npf.布施音人 b.落合康介\n\n仕事が夏休みでお休みの昼間、時間が空いたので関内のjazz bar上町63へ。和風のしつらえの店内に年季の入ったウッドベースとアップライトピアノが佇んでいます。\n今日は若い2人のdr無しの小編成でお二人のオリジナル曲の演奏。\n\n\n渋いトーンで抑えめのメロディラインやアンダーな響き、変拍子や無拍子、曲調の変化などを織り交ぜながら、草原のような広がりや精神的な表現を感じる演奏などが続き、1stラストはアップテンポに転じて無拍子のユニゾンのイントロからそのまま双方ソロをぶつけ合うような演奏からのブレークや、ざわつくピアノとそれに裏から合わせる高速ベースラインなど聴きどころ溢れるマジョリカで締め。\n\n\n2ndはさらに深く、感覚を音として表現するような曲から、怪しげなメロディの繰り返しからなるイントロからそのまま曲が進行し、２つの絡み合わないリズムが最後徐々に整う印象的な曲、そしてラストは弓の背ではじく特徴的な音から始まるベースイントロと両舷弾きの音色が心地良く草原的な広がりを感じたところから激しさを経てやがて内省的な表現に変化する壮大な作品でした。\n\n\n今回初めてお邪魔した上町63さんもとても心地良い空間で、今度は仕事終わりにまた聴きにきたいと思います。\n\n\n\n1. snowy egret 渋いトーンのバラードで曲調が何度も変化する。綺麗な一曲。\n\n2. thirdアンダーなトーンの中に綺麗めの旋律が光る\n3. railway広がりのある明るい曲\n4. folks on the hill スローテンポなバラード　切ない気持ちをベースが歌い上げるようなソロ\n5. マジョリカ　無拍子の合わせのイントロからそのまま双方ソロのような様相からのブレーク　ざわつくピアノとそれに合わせる高速ベースライン\n\n\n7. サンサーラ感覚を音として表現するような曲　\n8. once around the monolith 怪しげなメロディの繰り返しからなるイントロからそのまま曲が進む　２つの絡み合わないリズムが最後徐々に整い、\n9. estafe 夏 弓の背ではじく特徴的な音から始まるベースイントロ　両舷弾きの音色が心地良い草原的な広がりから激しさを経て内省的な表現に"
+    },
+    {
+      "id": "jazz-2026-07-27",
+      "date": "2026-07-27",
+      "venue": "酔いどれ伯爵",
+      "title": "",
+      "ensemble": "トリオ",
+      "summary": "トリオの良さを再確認。Moanin’を生で初鑑賞。",
+      "venue_note": "",
+      "players": [
+        {
+          "name": "松岡杏奈",
+          "instrument": "p",
+          "status": "出演",
+          "note": "明るいソロ、盛り上げ方が堪らない"
+        },
+        {
+          "name": "俵山ナオユキ",
+          "instrument": "b",
+          "status": "出演",
+          "note": "メロディックで格好いい"
+        },
+        {
+          "name": "矢藤健一郎",
+          "instrument": "ds",
+          "status": "出演",
+          "note": "El Gauchoのソロが最高"
+        }
+      ],
+      "songs": [
+        {
+          "title": "I Mean You",
+          "original": "I Mean You",
+          "note": "オープニングはラグタイム風のI Mean You イントロから明るく楽しげなピアノソロ🎹　ベースソロもメロディックに聴かせます 最後は気持ちのいい良いドラムソロもあって一曲目からボルテージ上がります",
+          "uncertain": false
+        },
+        {
+          "title": "Roy Allan",
+          "original": "Roy Allan",
+          "note": "次のRoy Allanはアンダーな感じの渋い曲　ベースが何とも格好いい 抑えめの序盤からピアノソロ終盤に向けての盛り上げ方が堪りません",
+          "uncertain": false
+        },
+        {
+          "title": "Something Special",
+          "original": "Something Special",
+          "note": "Something Specialはアップテンポな中に小気味良いベースラインとピアノソロが気持ちいい",
+          "uncertain": false
+        },
+        {
+          "title": "Rachid",
+          "original": "Rachid",
+          "note": "Rachidは優しいワルツの一曲で、優しい中に情熱を感じました",
+          "uncertain": false
+        },
+        {
+          "title": "Hey, It’s Me You’re Talking To",
+          "original": "Hey, It’s Me You’re Talking To",
+          "note": "1stラストのHey, It’s Me You’re Talking Toは疾走感溢れる一曲で、盛り上がった中あっという間の前半でした",
+          "uncertain": false
+        },
+        {
+          "title": "And Then I Wrote",
+          "original": "And Then I Wrote",
+          "note": "ジョージシェアリング　And Then I Wrote",
+          "uncertain": false
+        },
+        {
+          "title": "Felicia and Bianca",
+          "original": "Felicia and Bianca",
+          "note": "後半サンバの Felicia and Biancaは明るいピアノソロが似合う一曲",
+          "uncertain": false
+        },
+        {
+          "title": "peace",
+          "original": "peace",
+          "note": "peace バラード",
+          "uncertain": false
+        },
+        {
+          "title": "GLORIA’S STEP",
+          "original": "GLORIA’S STEP",
+          "note": "GLORIA’S STEP　これぞトリオと言った力強い一曲",
+          "uncertain": false
+        },
+        {
+          "title": "El Gaucho",
+          "original": "El Gaucho",
+          "note": "El Gaucho　ラテンのリズムで突っ走って、ヤトケンさんのドラムソロも最高",
+          "uncertain": false
+        },
+        {
+          "title": "Moanin’",
+          "original": "Moanin’",
+          "note": "アンコールはMoanin’ 何十回、百回以上聴いてる曲もLiveで聴くのは初めて🎹　聴き慣れたCDや配信の演奏と同じ所と違う所、それぞれを感じて楽しめました",
+          "uncertain": false
+        }
+      ],
+      "tags": [],
+      "cost": "",
+      "raw": "2026.7.27 酔いどれ伯爵\n松岡杏奈(p)俵山ナオユキ(b)矢藤健一郎(d)\n\n\n\n酔いどれ伯爵月末月曜恒例のヤトケントリオを聴きに行ってきました🥁\n前回のお誕生日ライブに引き続き、ヤトケンさんの演奏を楽しみに来店\n\n\nオープニングはラグタイム風のI Mean You イントロから明るく楽しげなピアノソロ🎹　ベースソロもメロディックに聴かせます 最後は気持ちのいい良いドラムソロもあって一曲目からボルテージ上がります\n次のRoy Allanはアンダーな感じの渋い曲　ベースが何とも格好いい 抑えめの序盤からピアノソロ終盤に向けての盛り上げ方が堪りません\nSomething Specialはアップテンポな中に小気味良いベースラインとピアノソロが気持ちいい\nRachidは優しいワルツの一曲で、優しい中に情熱を感じました\n1stラストのHey, It’s Me You’re Talking Toは疾走感溢れる一曲で、盛り上がった中あっという間の前半でした\n\n\nジョージシェアリング　And Then I Wrote\n後半サンバの Felicia and Biancaは明るいピアノソロが似合う一曲\npeace バラード　\nGLORIA’S STEP　これぞトリオと言った力強い一曲\nEl Gaucho　ラテンのリズムで突っ走って、ヤトケンさんのドラムソロも最高\nアンコールはMoanin’ 何十回、百回以上聴いてる曲もLiveで聴くのは初めて🎹　聴き慣れたCDや配信の演奏と同じ所と違う所、それぞれを感じて楽しめました\n\n\n今回トリオの良さを再確認したライブで、聴きに来るたびにいつも新しい感動をいただけるからやめられません♬\nありがとうございました🥁♬"
+    },
+    {
+      "id": "jazz-2026-07-11",
+      "date": "2026-07-11",
+      "venue": "酔いどれ伯爵",
+      "title": "ヤトケンバースデーライブ",
+      "ensemble": "",
+      "summary": "バースデーライブ。VnとVibが加わり幻想的。",
+      "venue_note": "満席、妻と来訪。",
+      "players": [
+        {
+          "name": "矢藤健一郎",
+          "instrument": "ds",
+          "status": "出演",
+          "note": ""
+        },
+        {
+          "name": "臼井（名不明）",
+          "instrument": "vib",
+          "status": "出演",
+          "note": "煌びやかな響き"
+        },
+        {
+          "name": "氏名不明",
+          "instrument": "vn",
+          "status": "出演",
+          "note": ""
+        }
+      ],
+      "songs": [
+        {
+          "title": "Cook’s Bay",
+          "original": "Cook’s bay",
+          "note": "1stはヤトケンバンド定番のCook’s bayからスタート、VnとVibが入っていつもより幻想的です🎻",
+          "uncertain": false
+        },
+        {
+          "title": "And then I wrote",
+          "original": "And then I wrote",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "something special",
+          "original": "something special",
+          "note": "something special Bibフィーチャーの煌びやかなイントロ",
+          "uncertain": false
+        },
+        {
+          "title": "softly as a morning sunrise",
+          "original": "softly as a morning sunrise",
+          "note": "有名なsoftly as a morning sunriseはアップテンポにラテンのリズムも入れたアレンジで気持ち良い聴き心地🎹",
+          "uncertain": false
+        },
+        {
+          "title": "Rain Climber",
+          "original": "Rain Climber",
+          "note": "Rain Climber original 大地の力のような曲",
+          "uncertain": false
+        },
+        {
+          "title": "Last tango in paris",
+          "original": "Last tango in paris",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "素直になれなくて",
+          "original": "素直になれなくて",
+          "note": "素直になれなくて シカゴ",
+          "uncertain": false
+        },
+        {
+          "title": "bluesete",
+          "original": "bluesete",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "Opus de func",
+          "original": "Opus de func",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "C journy",
+          "original": "C journy",
+          "note": "2ndのトリオ曲、C journyは力強いベースラインと緊張感のあるピアノのメロディラインが印象的",
+          "uncertain": false
+        },
+        {
+          "title": "Chiquilin de bachin",
+          "original": "Chiquilin de bachin",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "チコチコのフーバ",
+          "original": "チコチコのフーバ",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "金属泥棒",
+          "original": "金属泥棒",
+          "note": "金属泥棒 Vibの部品を盗まれた、イライラ感が各パートのソロに現れている",
+          "uncertain": false
+        }
+      ],
+      "tags": [],
+      "cost": "",
+      "raw": "2026.7.11 酔いどれ伯爵\n7/11の土曜日はヤトケンバースデーライブにご本人からお誘い頂きw、妻も初めて連れて行ってきました\nヤトケンさんの人気(と営業努力w)の結果、酔いどれ伯爵満席となって皆でお祝いいたしました🎉\n\n\n1stはヤトケンバンド定番のCook’s bayからスタート、VnとVibが入っていつもより幻想的です🎻\nVibの臼井さんは矢藤さんとは長くご一緒しているとのことで、お二人のトークもとても楽しく過ごせました🎤\nAnd then I wrote\nsomething special Bibフィーチャーの煌びやかなイントロ\n有名なsoftly as a morning sunriseはアップテンポにラテンのリズムも入れたアレンジで気持ち良い聴き心地🎹\nVibやVnをフィーチャーした曲が続きます\n\n\nRain Climber original 大地の力のような曲\nLast tango in paris \n\n\n素直になれなくて シカゴ\nbluesete\nOpus de func\n2ndのトリオ曲、C journyは力強いベースラインと緊張感のあるピアノのメロディラインが印象的\nChiquilin de bachin\nチコチコのフーバ\n金属泥棒 Vibの部品を盗まれた、イライラ感が各パートのソロに現れている"
+    },
+    {
+      "id": "jazz-2026-06-18",
+      "date": "2026-06-18",
+      "venue": "音空間Circle",
+      "title": "",
+      "ensemble": "カルテット",
+      "summary": "70〜80年代ポップスとジャズ。変拍子、力強いソロ。",
+      "venue_note": "初訪問。",
+      "players": [
+        {
+          "name": "加藤美幸",
+          "instrument": "vo",
+          "status": "出演",
+          "note": "優しい声"
+        },
+        {
+          "name": "Akiko",
+          "instrument": "p",
+          "status": "出演",
+          "note": "透明なキーボードの音質"
+        },
+        {
+          "name": "塩見暁俊",
+          "instrument": "b",
+          "status": "出演",
+          "note": ""
+        },
+        {
+          "name": "矢藤健一郎",
+          "instrument": "ds",
+          "status": "出演",
+          "note": ""
+        }
+      ],
+      "songs": [
+        {
+          "title": "Cook’s Bay",
+          "original": "クックスベイ",
+          "note": "インストのクックスベイ　静かな海のような",
+          "uncertain": false
+        },
+        {
+          "title": "street life",
+          "original": "street life",
+          "note": "street life ファンク",
+          "uncertain": false
+        },
+        {
+          "title": "JUST THE WAY YOU ARE",
+          "original": "JUST THE WAY YOU ARE",
+          "note": "BJ JUST THE WAY YOU ARE",
+          "uncertain": false
+        },
+        {
+          "title": "Speak low",
+          "original": "Speak low",
+          "note": "Speak low 6/8変拍子",
+          "uncertain": false
+        },
+        {
+          "title": "中央フリーウェイ",
+          "original": "中央フリーウェイ",
+          "note": "中央フリーウェイ　開始直前に出したキーボードの透明な音質が気持ちいい",
+          "uncertain": false
+        },
+        {
+          "title": "for all xxx love",
+          "original": "for all xxx love",
+          "note": "for all xxx love 優しい声で",
+          "uncertain": true
+        },
+        {
+          "title": "magic dance",
+          "original": "magic dance",
+          "note": "インストmagic dance",
+          "uncertain": false
+        },
+        {
+          "title": "風のシルエット",
+          "original": "風のシルエット",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "愛の喜びに包まれて",
+          "original": "愛の喜びに包まれて",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "Ribbon in the Sky",
+          "original": "ribon in the sky",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "beginners blues",
+          "original": "beginners blues",
+          "note": "beginners blues トリオ　ヤトケントリオの定番？",
+          "uncertain": false
+        },
+        {
+          "title": "You Taught My Heart to Sing",
+          "original": "you taught me heart to sing",
+          "note": "you taught me heart to sing マコイタイナー",
+          "uncertain": false
+        },
+        {
+          "title": "morning",
+          "original": "morning",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "isnt she love me",
+          "original": "isnt she love me",
+          "note": "",
+          "uncertain": false
+        }
+      ],
+      "tags": [],
+      "cost": "",
+      "raw": "2026.6.18 音空間Circle\nVo.加藤美幸 P.AKIKO B.塩見暁俊 Dr.矢藤健一郎\n\nヤトケンさんを追って、今日は初めて訪れる大口の音空間Circleへ🚃\n本日は少し懐かしい’70s~’80sのpopsなどからjazzを絡めて♬\nインストのクックスベイ　静かな海のような\nstreet life ファンク\nBJ JUST THE WAY YOU ARE\nSpeak low 6/8変拍子\n中央フリーウェイ　開始直前に出したキーボードの透明な音質が気持ちいい\nアップテンポのインスト　3人の力強いソロが圧巻\nfor all xxx love 優しい声で \n\n\nインストmagic dance\n風のシルエット\n愛の喜びに包まれて\nribon in the sky \nbeginners blues トリオ　ヤトケントリオの定番？\n\n\nyou taught me heart to sing マコイタイナー\nmorning \nisnt she love me"
+    },
+    {
+      "id": "jazz-2026-05-27",
+      "date": "2026-05-27",
+      "venue": "酔いどれ伯爵",
+      "title": "",
+      "ensemble": "カルテット",
+      "summary": "ラテンのリズム、重く苦しい曲の表現。",
+      "venue_note": "",
+      "players": [
+        {
+          "name": "瑞原羽弥都",
+          "instrument": "vo",
+          "status": "出演",
+          "note": "低く広がる声が胸に染み込む"
+        },
+        {
+          "name": "Akiko",
+          "instrument": "p",
+          "status": "出演",
+          "note": ""
+        },
+        {
+          "name": "石井康二",
+          "instrument": "b",
+          "status": "出演",
+          "note": "渋いイントロ、いぶし銀のソロ"
+        },
+        {
+          "name": "矢藤健一郎",
+          "instrument": "ds",
+          "status": "出演",
+          "note": ""
+        }
+      ],
+      "songs": [
+        {
+          "title": "キャラバン",
+          "original": "キャラバン",
+          "note": "キャラバン　渋いベースのイントロからスタートラテンのリズムと4ビートが繰り返しながら盛り上げていく　ソロからテーマエンディングまで1曲目から勢い良く飛ばす",
+          "uncertain": false
+        },
+        {
+          "title": "Cook’s Bay",
+          "original": "クックスベイ",
+          "note": "クックスベイ　シンプルなベースラインが美しい　静かな中にも手数あふれる聞き応えある演奏",
+          "uncertain": false
+        },
+        {
+          "title": "begin the begin",
+          "original": "begin the begin",
+          "note": "begin the begin ゆったりしたラテンのリズムのVo曲",
+          "uncertain": false
+        },
+        {
+          "title": "夢見るシャンソン人形",
+          "original": "夢見るシャンソン人形",
+          "note": "夢見るシャンソン人形　昔の歌謡曲でもカバーされていた？",
+          "uncertain": false
+        },
+        {
+          "title": "a lovely way to spend night",
+          "original": "a lovely way to spend night",
+          "note": "素敵な夜の過ごし方　a lovely way to spend night スローなバラード",
+          "uncertain": false
+        },
+        {
+          "title": "too than hot",
+          "original": "too than hot",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "ケセラセラ",
+          "original": "ケセラセラ",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "You and the night and the music",
+          "original": "You and the night and the music",
+          "note": "You and the night and the music いぶし銀のベースソロが聴かせる",
+          "uncertain": false
+        },
+        {
+          "title": "dream",
+          "original": "dream",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "the centimental gentleman from Georgia",
+          "original": "the centimental gentleman from Georgia",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "Im fool to want you",
+          "original": "Im fool to want you",
+          "note": "Im fool to want you 重く苦しい曲　思わず息が止まる",
+          "uncertain": false
+        },
+        {
+          "title": "toco tico",
+          "original": "toco tico",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "sunrise sunset",
+          "original": "sunrise sunset",
+          "note": "sunrise sunset ベースのソロ伴奏ヴォーカルから始まるバラード",
+          "uncertain": false
+        },
+        {
+          "title": "素敵な貴方",
+          "original": "素敵な貴方",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "fly me to the moon",
+          "original": "fly me to the moon",
+          "note": "",
+          "uncertain": false
+        }
+      ],
+      "tags": [],
+      "cost": "",
+      "raw": "2026.5.27 酔いどれ伯爵\n瑞原羽弥都(vo)Akiko(p)石井康二(b)矢藤健一郎(d)\n\nどこに聴きに行こうかと今日ジャスのサイトを検索するとヤトケンさんの名前をを見かけて、本日も安定の酔いどれ伯爵へ🥁\n\n\nキャラバン　渋いベースのイントロからスタートラテンのリズムと4ビートが繰り返しながら盛り上げていく　ソロからテーマエンディングまで1曲目から勢い良く飛ばす\nクックスベイ　シンプルなベースラインが美しい　静かな中にも手数あふれる聞き応えある演奏\n\n\nbegin the begin ゆったりしたラテンのリズムのVo曲　\n瑞原さんの低く拡がる声が身体と胸に染み込んでくる\n夢見るシャンソン人形　昔の歌謡曲でもカバーされていた？\n素敵な夜の過ごし方　a lovely way to spend night スローなバラード\ntoo than hot \nケセラセラ　\nYou and the night and the music いぶし銀のベースソロが聴かせる\n\n\n有名なボサノバの一曲　\ndream \nthe centimental gentleman from Georgia \nIm fool to want you 重く苦しい曲　思わず息が止まる\ntoco tico \nsunrise sunset ベースのソロ伴奏ヴォーカルから始まるバラード\n素敵な貴方　\nfly me to the moon"
+    },
+    {
+      "id": "jazz-2026-05-24",
+      "date": "2026-05-24",
+      "venue": "a l'aise",
+      "title": "",
+      "ensemble": "トリオ",
+      "summary": "ラテンからハードバップまで。",
+      "venue_note": "",
+      "players": [
+        {
+          "name": "西田純子",
+          "instrument": "p",
+          "status": "出演",
+          "note": "響きの美しいソロ"
+        },
+        {
+          "name": "安田幸司",
+          "instrument": "b",
+          "status": "出演",
+          "note": "格好いいイントロとアウトロ、切ないソロ"
+        },
+        {
+          "name": "田村陽介",
+          "instrument": "ds",
+          "status": "出演",
+          "note": ""
+        }
+      ],
+      "songs": [
+        {
+          "title": "I’ve Never Been in Love Before",
+          "original": "Ive never been in love before",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "ladies in mercedes",
+          "original": "ladies in mercedes",
+          "note": "ladies in mercedes 繰り返しフレーズから徐々に音が厚くなってラテンのリズムが主題になってくる",
+          "uncertain": false
+        },
+        {
+          "title": "いつか王子様が",
+          "original": "いつか王子様が",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "as time goes by",
+          "original": "as time goes by",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "the kicker",
+          "original": "the kicker",
+          "note": "the kicker 後半に向けた、濃いめ、の曲",
+          "uncertain": false
+        },
+        {
+          "title": "cat walk",
+          "original": "cat walk",
+          "note": "cat walk ベースのイントロアウトロカッコいい",
+          "uncertain": false
+        },
+        {
+          "title": "matrix",
+          "original": "matrix",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "thats all",
+          "original": "thats all",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "jingalo",
+          "original": "jingalo",
+          "note": "jingalo ac jobin 切ないベースソロ",
+          "uncertain": false
+        },
+        {
+          "title": "リベルタンゴ",
+          "original": "リベルタンゴ",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "when you smile",
+          "original": "when you smile",
+          "note": "",
+          "uncertain": false
+        }
+      ],
+      "tags": [],
+      "cost": "",
+      "raw": "2026.5.24 a l’aise\n西田純子(pf) 安田幸司(b) 田村陽介(ds)\n\n4ヶ月前の酔いどれ伯爵でのトリオの日にお会いしたピアノの西田さんからリーダーライブのお誘いを受け、吉祥寺のa l’iseへ🚃\n響きの美しい西田さんのピアノソロから\nIve never been in love before\nladies in mercedes 繰り返しフレーズから徐々に音が厚くなってラテンのリズムが主題になってくる\nいつか王子様が\nas time goes by \n\nthe kicker 後半に向けた、濃いめ、の曲\ncat walk ベースのイントロアウトロカッコいい\nmatrix \nblues進行をベースにした構築的な曲、徐々にハードバップ的な演奏に\nthats all \njingalo ac jobin 切ないベースソロ\nリベルタンゴ \nwhen you smile"
+    },
+    {
+      "id": "jazz-2026-05-15",
+      "date": "2026-05-15",
+      "venue": "酔いどれ伯爵",
+      "title": "",
+      "ensemble": "クインテット",
+      "summary": "パーカッションの疾走感。The Giftを生演奏で聴けた喜び、Spainで盛り上がる。",
+      "venue_note": "適度な広さとソファ、居心地が最高。",
+      "players": [
+        {
+          "name": "中村尚美",
+          "instrument": "vo",
+          "status": "出演",
+          "note": "伸びやかで素敵な歌声"
+        },
+        {
+          "name": "杉山美樹",
+          "instrument": "p",
+          "status": "出演",
+          "note": "ピアノの響き"
+        },
+        {
+          "name": "大森哲也",
+          "instrument": "b",
+          "status": "出演",
+          "note": ""
+        },
+        {
+          "name": "小林慎",
+          "instrument": "per",
+          "status": "出演",
+          "note": "熱いソロ"
+        },
+        {
+          "name": "矢藤健一郎",
+          "instrument": "ds",
+          "status": "出演",
+          "note": "熱いソロ"
+        }
+      ],
+      "songs": [
+        {
+          "title": "213ラテンナンバー",
+          "original": "213ラテンナンバー",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "take the A train",
+          "original": "take the A train",
+          "note": "take the A train はVoが入って、伸びやかで素敵な歌声がこの曲では新鮮でした🎤",
+          "uncertain": false
+        },
+        {
+          "title": "smile",
+          "original": "smile",
+          "note": "smile 静かなバラード",
+          "uncertain": false
+        },
+        {
+          "title": "cry me a river",
+          "original": "cry me a river",
+          "note": "cry me a river pfの響き",
+          "uncertain": false
+        },
+        {
+          "title": "the gift",
+          "original": "the gift",
+          "note": "小気味良いラテンナンバーのthe gift はJazzの生演奏が好きになったきっかけとも言える曲で昔から好きだったので、今日思いがけず目の前で演奏してもらえたのは懐かしくも嬉しい体験です✨",
+          "uncertain": false
+        },
+        {
+          "title": "almost I’ve been in love",
+          "original": "almost I’ve been in love",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "reflex",
+          "original": "reflex",
+          "note": "reflex  perとdeの熱いソロ",
+          "uncertain": false
+        },
+        {
+          "title": "like a lover",
+          "original": "like a lover",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "honey that roses",
+          "original": "honey that roses",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "on the sunny side of the street",
+          "original": "on the sunny side of the street",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "spain",
+          "original": "spain",
+          "note": "最後にアンコールのspainでは熱いヴォーカルからperとdrのソロまで盛り上がって締めとなりました♪",
+          "uncertain": false
+        }
+      ],
+      "tags": [],
+      "cost": "",
+      "raw": "2026.5.15 酔いどれ伯爵\n中村尚美(vo)杉山美樹(p)大森哲也(b)小林慎(per)矢藤健一郎(d)\n\n3月4月忙しく、2ヶ月ぶりの酔いどれ🎷\n2日前に久々にJazz聴いて、短時間で欲求不満だったのでまたすぐに聴きにきました\n\n\n色々なライブハウスに出掛けたいと思っているけど、なんだかんだ行ってしまうのが酔いどれ伯爵\n適度な広さとゆったり寛げるソファで居心地が最高のお店です\n今日もプレイヤーの方々の編成とドラムのヤトケンさんを見て間違い無いと確信して来訪🥁\n\n\nオープニングナンバーはperが加わることでの心地良い疾走感から熱いperソロへ\n213ラテンナンバー\ntake the A train はVoが入って、伸びやかで素敵な歌声がこの曲では新鮮でした🎤\nsmile 静かなバラード\ncry me a river pfの響き\n小気味良いラテンナンバーのthe gift はJazzの生演奏が好きになったきっかけとも言える曲で昔から好きだったので、今日思いがけず目の前で演奏してもらえたのは懐かしくも嬉しい体験です✨\nalmost I’ve been in love \n\n\n不思議なラテンのメロディで流れるように高まっていく\nreflex  perとdeの熱いソロ\nlike a lover \nhoney that roses\non the sunny side of the street \n最後にアンコールのspainでは熱いヴォーカルからperとdrのソロまで盛り上がって締めとなりました♪\nいつ聞きに来ても最高の演奏をしてくれて、本当にありがとうございます😃"
+    },
+    {
+      "id": "jazz-2026-05-13",
+      "date": "2026-05-13",
+      "venue": "Hot Pepper",
+      "title": "",
+      "ensemble": "カルテット",
+      "summary": "時間がなく1stのみ。",
+      "venue_note": "",
+      "players": [
+        {
+          "name": "深尾マサキ",
+          "instrument": "p",
+          "status": "出演",
+          "note": ""
+        },
+        {
+          "name": "福沢佑",
+          "instrument": "b",
+          "status": "出演",
+          "note": ""
+        },
+        {
+          "name": "宮川理",
+          "instrument": "ds",
+          "status": "出演",
+          "note": ""
+        },
+        {
+          "name": "Mao",
+          "instrument": "vo",
+          "status": "出演",
+          "note": ""
+        }
+      ],
+      "songs": [],
+      "tags": [],
+      "cost": "",
+      "raw": "2026.5.13 hotpepper\nP深尾マサキ B福沢佑 Dr宮川理 Vo Mao\n\n時間無く、1stのみ"
+    },
+    {
+      "id": "jazz-2026-03-04",
+      "date": "2026-03-04",
+      "venue": "酔いどれ伯爵",
+      "title": "",
+      "ensemble": "カルテット",
+      "summary": "ゆったり軽快なトリオ、チュニジアの夜の情熱的な演奏。",
+      "venue_note": "",
+      "players": [
+        {
+          "name": "中村真弓",
+          "instrument": "vo",
+          "status": "出演",
+          "note": "力強い歌声、心落ち着く"
+        },
+        {
+          "name": "高島愉",
+          "instrument": "p",
+          "status": "出演",
+          "note": ""
+        },
+        {
+          "name": "中村新太郎",
+          "instrument": "b",
+          "status": "出演",
+          "note": "歌うベース、手練れの演奏"
+        },
+        {
+          "name": "峰麻衣子",
+          "instrument": "ds",
+          "status": "出演",
+          "note": ""
+        }
+      ],
+      "songs": [
+        {
+          "title": "You'd Be So Nice to Come Home To",
+          "original": "You'd Be So Nice to Come Home To",
+          "note": "You'd Be So Nice to Come Home To は歌うベースと力強いヴォーカルが印象的",
+          "uncertain": false
+        },
+        {
+          "title": "just two of us",
+          "original": "just two of us",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "alfie",
+          "original": "alfie",
+          "note": "alfie 昔よく聴いたアルバムを思い出す",
+          "uncertain": false
+        },
+        {
+          "title": "moonriver",
+          "original": "moonriver",
+          "note": "moonriver 心落ち着ける歌声",
+          "uncertain": false
+        },
+        {
+          "title": "on a deuday",
+          "original": "on a deuday",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "チュニジアの夜",
+          "original": "チュニジアの夜",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "枯葉",
+          "original": "枯葉",
+          "note": "枯葉　弓引きの響き",
+          "uncertain": false
+        },
+        {
+          "title": "killing me softly with his song",
+          "original": "killing me softly with his song",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "smile",
+          "original": "smile",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "take the A train",
+          "original": "take the A train",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "My Funny Valentine",
+          "original": "my funny balentine",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "fly me to the moon",
+          "original": "fly me to the moon",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "over the rainbow",
+          "original": "over the rainbow",
+          "note": "",
+          "uncertain": false
+        }
+      ],
+      "tags": [],
+      "cost": "",
+      "raw": "2026.3.4 酔いどれ伯爵\n中村真弓(vo)高島愉(p)中村新太郎(b)峰麻衣子(d)\n\nJRが止まってしまったけれど何とか関内に辿り着き、酔いどれ伯爵へ。今日はジャズヴォーカルを聴きに。\n\n\nゆったりと軽快なtrioの演奏から\nYou'd Be So Nice to Come Home To は歌うベースと力強いヴォーカルが印象的\n\n\njust two of us \nalfie 昔よく聴いたアルバムを思い出す\ntrio\nmoonriver 心落ち着ける歌声\non a deuday\nチュニジアの夜\n特徴的なベースライン、ドラムのボンゴプレイ、ヴォーカルで聴くのは初めて、情熱的\ntrio\n枯葉　弓引きの響き\nkilling me softly with his song\nsmile \ntake the A train \nmy funny balentine\n手練れのベース\nfly me to the moon\nover the rainbow"
+    },
+    {
+      "id": "jazz-2026-02-20",
+      "date": "2026-02-20",
+      "venue": "Nica's",
+      "title": "",
+      "ensemble": "カルテット",
+      "summary": "スタンダード中心、熱いソロとラテンへの展開。",
+      "venue_note": "テーブル席で正面から鑑賞、チーズトマトピザが美味しい。",
+      "players": [
+        {
+          "name": "横原由梨子",
+          "instrument": "ts",
+          "status": "出演",
+          "note": "心地よい低く伸びやかな音色、熱いソロ"
+        },
+        {
+          "name": "大徳俊幸",
+          "instrument": "p",
+          "status": "出演",
+          "note": "美しい響き、軽やかなソロ"
+        },
+        {
+          "name": "小牧良平",
+          "instrument": "b",
+          "status": "出演",
+          "note": "歌うようなメロディライン"
+        },
+        {
+          "name": "村上寛",
+          "instrument": "ds",
+          "status": "出演",
+          "note": "小気味よいソロ、ラテンへの展開が最高"
+        }
+      ],
+      "songs": [
+        {
+          "title": "this time is dreams on me",
+          "original": "this time is dreams on me",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "lover coke",
+          "original": "lover coke",
+          "note": "lover coke ベースとのユニゾンからのベースソロ",
+          "uncertain": false
+        },
+        {
+          "title": "angel eyes",
+          "original": "angel eyes",
+          "note": "angel eyes tsの音色、ピアノの美しい響き",
+          "uncertain": false
+        },
+        {
+          "title": "What Is This Thing Called Love?",
+          "original": "what is this things called love",
+          "note": "1st最後のwhat is this things called loveは自分の好きな曲で、今回は速くて格好いいアレンジで熱く鳴らすtsや、ドラムソロからラテンが入るところなど最高です🥁\nwhat is this things called love これは好きな曲、速く格好いいアレンジで熱く鳴らす、ドラムソロからラテンが入るところが最高",
+          "uncertain": false
+        },
+        {
+          "title": "when lights were low",
+          "original": "when lights were low",
+          "note": "when lights were low 軽やかなピアノソロ",
+          "uncertain": false
+        },
+        {
+          "title": "is this ?",
+          "original": "is this ?",
+          "note": "is this ?重厚なブルース　tsのブロウからのハイトーン　ベースソロのグリッサンド",
+          "uncertain": true
+        },
+        {
+          "title": "Body and Soul",
+          "original": "body and doul",
+          "note": "body and doul  力強いtsソロから美しいピアノソロ、歌うような美しいメロディラインのベースソロ",
+          "uncertain": false
+        },
+        {
+          "title": "be bop",
+          "original": "be bop",
+          "note": "be bop tsが唸るハードなナンバー、弾けるピアノソロ、",
+          "uncertain": false
+        },
+        {
+          "title": "mc",
+          "original": "mc",
+          "note": "",
+          "uncertain": true
+        }
+      ],
+      "tags": [],
+      "cost": "",
+      "raw": "2026.2.20 町田Nica’s\n横原由梨子(ts)\n大徳俊幸(p)、小牧良平(b)、村上 寛(ds)\n\n今日も仕事帰りにNica’sへ\nいつもNica’sではカウンター席で聴いていたけれど今回は直前に予約して初めてテーブル席へ\nやはりプレイヤーの正面で聴けるのが嬉しい\n頼んだチーズトマトピザはチーズたっぷりで美味しい🍕\n\n\ntsフロントのカルテットなので楽しめるのは間違いないのだけれど、横原さんのtsの音色が心地よく、選曲も好みのスタンダード系中心で楽しく演奏に浸れました🎷\n\n\n1st最後のwhat is this things called loveは自分の好きな曲で、今回は速くて格好いいアレンジで熱く鳴らすtsや、ドラムソロからラテンが入るところなど最高です🥁\n\n\nまた、バラードでの美しい響きのピアノソロや歌うようなメロディラインのベースソロにも惹かれました🎹\n\n\n2ndラストは弾けるような勢いのBe-Bopで皆さんの演奏をたっぷりと堪能してあっという間の2ステージでした🎷\n\n\nthis time is dreams on me\n低く伸びやかなtsが心地良い、ベースソロのメロディライン、小気味良いドラムソロ\nlover coke ベースとのユニゾンからのベースソロ\nangel eyes tsの音色、ピアノの美しい響き\n低く抑えたトーンのベースからの高まり、歌うように低く打ち鳴らすベース\nwhat is this things called love これは好きな曲、速く格好いいアレンジで熱く鳴らす、ドラムソロからラテンが入るところが最高\nwhen lights were low 軽やかなピアノソロ\nis this ?重厚なブルース　tsのブロウからのハイトーン　ベースソロのグリッサンド\nbody and doul  力強いtsソロから美しいピアノソロ、歌うような美しいメロディラインのベースソロ\nbe bop tsが唸るハードなナンバー、弾けるピアノソロ、\nmc"
+    },
+    {
+      "id": "jazz-2026-02-18",
+      "date": "2026-02-18",
+      "venue": "A-TRAIN",
+      "title": "",
+      "ensemble": "",
+      "summary": "心地よいジャズ。Lotus Blossomの力強い旋律とリズム。",
+      "venue_note": "コンパクトな室内、音が直接届く。",
+      "players": [
+        {
+          "name": "朝倉由里",
+          "instrument": "p",
+          "status": "出演",
+          "note": ""
+        },
+        {
+          "name": "小泉髙之",
+          "instrument": "ds",
+          "status": "出演",
+          "note": ""
+        },
+        {
+          "name": "中津裕子",
+          "instrument": "b",
+          "status": "出演",
+          "note": ""
+        },
+        {
+          "name": "さよこ（姓不明）",
+          "instrument": "vo",
+          "status": "出演",
+          "note": "やさしく力強い歌声"
+        }
+      ],
+      "songs": [
+        {
+          "title": "up jumped …",
+          "original": "up jumped …",
+          "note": "up jumped …心地良いジャズ",
+          "uncertain": true
+        },
+        {
+          "title": "Monk’s Dream",
+          "original": "monks dream",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "search for peace",
+          "original": "search for peace",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "lotus blossom",
+          "original": "lotus blossom",
+          "note": "kenny doham  lotus blossom 力強いメロディとリズムが押し寄せる",
+          "uncertain": false
+        },
+        {
+          "title": "ナウシカ",
+          "original": "ナウシカ",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "in the morning",
+          "original": "in the morning",
+          "note": "お店のママさよこさんのヴォーカル　in the morning やさしく力強い歌声　＋1曲",
+          "uncertain": false
+        },
+        {
+          "title": "song for ビルバオ",
+          "original": "song for ビルバオ",
+          "note": "song for ビルバオ… pat meserny 特徴的なベースラインから",
+          "uncertain": false
+        },
+        {
+          "title": "sunborelo",
+          "original": "sunborelo",
+          "note": "sunborelo ラテン",
+          "uncertain": false
+        },
+        {
+          "title": "You Taught My Heart to Sing",
+          "original": "you taught my heart to sing",
+          "note": "you taught my heart to sing…Mcoy tyner",
+          "uncertain": false
+        },
+        {
+          "title": "エリーゼのために",
+          "original": "エリーゼのために",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "some other time",
+          "original": "some other time",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "piece of cake",
+          "original": "piece of cake",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "bd pouel",
+          "original": "bd pouel",
+          "note": "",
+          "uncertain": true
+        }
+      ],
+      "tags": [],
+      "cost": "",
+      "raw": "2026.2.18 学芸大学A-TRAIN\nPiano:朝倉由里Drums:小泉髙之Bass:中津裕子\n\n学芸大学駅の目の前にあるウッドベースとハンバーガーがトレードマークのA-TRAIN\n初めて訪れた店内はシックな黒の内装にカウンターとグランドピアノでほぼ占められている\n10人も入れば満席のコンパクトな室内にtrioの音が響き渡る\nプレイヤーの発する音がダイレクトに耳に届く空間\nup jumped …心地良いジャズ\nmonks dream \nsearch for peace \n kenny doham  lotus blossom 力強いメロディとリズムが押し寄せる\nナウシカ\nお店のママさよこさんのヴォーカル　in the morning やさしく力強い歌声　＋1曲\n\n\nsong for ビルバオ… pat meserny 特徴的なベースラインから\nsunborelo ラテン\nyou taught my heart to sing…Mcoy tyner\nエリーゼのために\nsome other time\npiece of cake\nbd pouel"
+    },
+    {
+      "id": "jazz-2026-02-13",
+      "date": "2026-02-13",
+      "venue": "Nica's",
+      "title": "",
+      "ensemble": "カルテット",
+      "summary": "圧倒的な熱気とテクニック、ファンクの溜め感。",
+      "venue_note": "LPと手作りプレイヤー、満席。",
+      "players": [
+        {
+          "name": "森田修史",
+          "instrument": "ts",
+          "status": "出演",
+          "note": ""
+        },
+        {
+          "name": "魚返明未",
+          "instrument": "p",
+          "status": "出演",
+          "note": "美しいピアノ、立ち上がるほどのソロ"
+        },
+        {
+          "name": "落合康介",
+          "instrument": "b",
+          "status": "出演",
+          "note": ""
+        },
+        {
+          "name": "中村海斗",
+          "instrument": "ds",
+          "status": "出演",
+          "note": "力強くテクニカル、圧巻のソロ"
+        }
+      ],
+      "songs": [
+        {
+          "title": "翡翠の瞑想",
+          "original": "翡翠の瞑想",
+          "note": "org.翡翠の瞑想、地の底からゆっくりと湧き上がって来るよう、力強くテクニカルなドラミング、美しいピアノ",
+          "uncertain": false
+        },
+        {
+          "title": "snowy Egret",
+          "original": "snowy Egret",
+          "note": "org.snowy Egret おどろおどろしいイントロからゆったり伸びやかな曲調を経て激しく、そして緩やかに",
+          "uncertain": false
+        },
+        {
+          "title": "work ?",
+          "original": "work ?",
+          "note": "work ? 沼に投げ込まらたような感覚",
+          "uncertain": true
+        },
+        {
+          "title": "on the verge of hope",
+          "original": "on the verge of hope",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "see you on the other side",
+          "original": "see you on the other side",
+          "note": "",
+          "uncertain": false
+        }
+      ],
+      "tags": [],
+      "cost": "",
+      "raw": "2026.2.13 Nica’s\n森田修史(ts)\n魚返明未(p)、落合康介(b)、中村海斗(ds)\n\nカウンターには山のようなLPレコードと手作りのレコードプレイヤー、ライブの合間には店中にしっとりとした音が力強く響く、いつしか満席に\norg.翡翠の瞑想、地の底からゆっくりと湧き上がって来るよう、力強くテクニカルなドラミング、美しいピアノ\norg.テクニックと音の洪水に酔いしれる\norg.snowy Egret おどろおどろしいイントロからゆったり伸びやかな曲調を経て激しく、そして緩やかに\nfunc jazz ファンクの溜め感と圧が気持ちいい、立ち上がるほどのピアノソロ、圧巻のドラムソロ\n前半1時間の熱演\nwork ? 沼に投げ込まらたような感覚\n圧倒的 熱気が充満してはち切れそう\non the verge of hope \nsee you on the other side"
+    },
+    {
+      "id": "jazz-2026-02-10",
+      "date": "2026-02-10",
+      "venue": "Jammin'",
+      "title": "",
+      "ensemble": "",
+      "summary": "疾走感とピアノの素敵な響き。出演者記載なし。",
+      "venue_note": "",
+      "players": [],
+      "songs": [
+        {
+          "title": "I REMEMBER APRIL",
+          "original": "I REMEMBER APRIL",
+          "note": "I REMEMBER APRIL 疾走感",
+          "uncertain": false
+        },
+        {
+          "title": "BLUE BOSSA",
+          "original": "BLUE BOSSA",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "the very thought of you",
+          "original": "the very thought of you",
+          "note": "the very thought of you pfの素敵な響き",
+          "uncertain": false
+        },
+        {
+          "title": "順風満帆",
+          "original": "順風満帆",
+          "note": "orig. 順風満帆　拡がり感",
+          "uncertain": false
+        },
+        {
+          "title": "紅蓮華",
+          "original": "紅蓮華",
+          "note": "紅蓮華　枯葉　アグレッシブ",
+          "uncertain": false
+        },
+        {
+          "title": "枯葉",
+          "original": "枯葉",
+          "note": "紅蓮華　枯葉　アグレッシブ",
+          "uncertain": false
+        },
+        {
+          "title": "work song",
+          "original": "work song",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "自転車漕いで",
+          "original": "自転車漕いで",
+          "note": "orig. 自転車漕いで",
+          "uncertain": false
+        },
+        {
+          "title": "愛するSir duke",
+          "original": "愛するSir duke",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "if you could see me now",
+          "original": "if you could see me now",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "What Is This Thing Called Love?",
+          "original": "what is this thing called love",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "you are the sunshine of my life",
+          "original": "you are the sunshine of my life",
+          "note": "",
+          "uncertain": false
+        }
+      ],
+      "tags": [],
+      "cost": "",
+      "raw": "2026.2.10 Jammin\nI REMEMBER APRIL 疾走感\nBLUE BOSSA \nthe very thought of you pfの素敵な響き\norig. 順風満帆　拡がり感\n紅蓮華　枯葉　アグレッシブ\nwork song\norig. 自転車漕いで\n愛するSir duke\nif you could see me now\nwhat is this thing called love\nyou are the sunshine of my life"
+    },
+    {
+      "id": "jazz-2026-02-06",
+      "date": "2026-02-06",
+      "venue": "酔いどれ伯爵",
+      "title": "",
+      "ensemble": "カルテット",
+      "summary": "渋く格好いい演奏、退廃的な熱さ。",
+      "venue_note": "",
+      "players": [
+        {
+          "name": "牧かおる",
+          "instrument": "vo",
+          "status": "出演",
+          "note": "しっとり綺麗な歌声"
+        },
+        {
+          "name": "平山惠勇",
+          "instrument": "ds",
+          "status": "出演",
+          "note": ""
+        },
+        {
+          "name": "柳隼一",
+          "instrument": "p",
+          "status": "出演",
+          "note": ""
+        },
+        {
+          "name": "グレッグリー",
+          "instrument": "b",
+          "status": "出演",
+          "note": ""
+        }
+      ],
+      "songs": [
+        {
+          "title": "harbie hancok dream dance dolphin?",
+          "original": "harbie hancok dream dance dolphin?",
+          "note": "渋く格好いい harbie hancok dream dance dolphin?",
+          "uncertain": true
+        },
+        {
+          "title": "estrada di sol",
+          "original": "estrada di sol",
+          "note": "estrada di sol. ac jobin",
+          "uncertain": false
+        },
+        {
+          "title": "cry me a river",
+          "original": "cry me a river",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "dreamer",
+          "original": "dreamer",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "チェロキー",
+          "original": "チェロキー",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "humpty dumpty",
+          "original": "humpty dumpty",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "the good life",
+          "original": "the good life",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "All the things you are",
+          "original": "All the things you are",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "Sophisticated Lady",
+          "original": "sofisticated lady",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "想い溢れて",
+          "original": "想い溢れて",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "spain",
+          "original": "spain",
+          "note": "",
+          "uncertain": false
+        }
+      ],
+      "tags": [],
+      "cost": "",
+      "raw": "2026.2.6 酔いどれ伯爵\n牧かおる(vo) 平山惠勇(ｄ) 柳隼一(ｐ) グレッグリー(b) \n渋く格好いい harbie hancok dream dance dolphin?\n 退廃的な熱さ\nしっとり　綺麗な歌声に浸る\nestrada di sol. ac jobin\ncry me a river\ndreamer \nチェロキー\nhumpty dumpty\nthe good life\nAll the things you are\nsofisticated lady\n想い溢れて\nspain"
+    },
+    {
+      "id": "jazz-2026-01-30",
+      "date": "2026-01-30",
+      "venue": "INTO THE BLUE",
+      "title": "",
+      "ensemble": "クインテット",
+      "summary": "木漏れ日の疾走感、春の海のベースソロ。",
+      "venue_note": "",
+      "players": [
+        {
+          "name": "三上貴大",
+          "instrument": "tp",
+          "status": "出演",
+          "note": ""
+        },
+        {
+          "name": "中村響",
+          "instrument": "ts",
+          "status": "出演",
+          "note": ""
+        },
+        {
+          "name": "谷井海",
+          "instrument": "p",
+          "status": "出演",
+          "note": ""
+        },
+        {
+          "name": "安カ川大樹",
+          "instrument": "b",
+          "status": "出演",
+          "note": ""
+        },
+        {
+          "name": "塚田陽太",
+          "instrument": "ds",
+          "status": "出演",
+          "note": ""
+        }
+      ],
+      "songs": [
+        {
+          "title": "original x3",
+          "original": "original x3",
+          "note": "",
+          "uncertain": true
+        },
+        {
+          "title": "木漏れ日",
+          "original": "木漏れ日",
+          "note": "original.木漏れ日　疾走感",
+          "uncertain": false
+        },
+        {
+          "title": "great joy",
+          "original": "great joy",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "春の海",
+          "original": "春の海",
+          "note": "春の海　ベースソロ",
+          "uncertain": false
+        },
+        {
+          "title": "diremma",
+          "original": "diremma",
+          "note": "",
+          "uncertain": true
+        },
+        {
+          "title": "The Gentle Art of Love",
+          "original": "the jentle art of love",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "raw orig.",
+          "original": "raw orig.",
+          "note": "",
+          "uncertain": true
+        },
+        {
+          "title": "上を向いて歩こう",
+          "original": "上を向いて歩こう",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "1+1=3",
+          "original": "1+1=3",
+          "note": "1+1=3 orig.",
+          "uncertain": false
+        }
+      ],
+      "tags": [],
+      "cost": "",
+      "raw": "2026.1.30 INTO THE BLUE\n三上貴大クインテット 三上貴大(tp) 中村響(ts) 谷井海(pf) 安カ川大樹(b) 塚田陽太(dr)\n\noriginal x3\noriginal.木漏れ日　疾走感\ngreat joy\n\n\n春の海　ベースソロ\ndiremma\nthe jentle art of love\nraw orig.\n上を向いて歩こう\n1+1=3 orig."
+    },
+    {
+      "id": "jazz-2026-01-26",
+      "date": "2026-01-26",
+      "venue": "酔いどれ伯爵",
+      "title": "",
+      "ensemble": "トリオ",
+      "summary": "",
+      "venue_note": "",
+      "players": [
+        {
+          "name": "西田純子",
+          "instrument": "p",
+          "status": "出演",
+          "note": ""
+        },
+        {
+          "name": "大月裕信",
+          "instrument": "b",
+          "status": "出演",
+          "note": ""
+        },
+        {
+          "name": "矢藤健一郎",
+          "instrument": "ds",
+          "status": "出演",
+          "note": ""
+        }
+      ],
+      "songs": [
+        {
+          "title": "Cook’s Bay",
+          "original": "クックズベイ",
+          "note": "クックズベイ　ケニーバロン",
+          "uncertain": false
+        },
+        {
+          "title": "magic dance",
+          "original": "magic dance",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "to the little man",
+          "original": "to the little man",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "four brothers",
+          "original": "four brothers",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "like someone in love",
+          "original": "like someone in love",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "funkallero",
+          "original": "funkallero",
+          "note": "",
+          "uncertain": false
+        },
+        {
+          "title": "latour",
+          "original": "latour",
+          "note": "",
+          "uncertain": false
+        }
+      ],
+      "tags": [],
+      "cost": "",
+      "raw": "2026.1.26 酔いどれ伯爵\n西田純子(ｐ) 大月裕信(b) 矢藤健一郎(ｄ) \nクックズベイ　ケニーバロン\nmagic dance\nto the little man\nfour brothers\nlike someone in love\nfunkallero\nlatour"
+    },
+    {
+      "id": "jazz-2026-01-23",
+      "date": "2026-01-23",
+      "venue": "酔いどれ伯爵",
+      "title": "",
+      "ensemble": "カルテット",
+      "summary": "",
+      "venue_note": "飲食・支払額の記録あり。",
+      "players": [
+        {
+          "name": "古谷享子",
+          "instrument": "as",
+          "status": "出演",
+          "note": ""
+        },
+        {
+          "name": "大橋祐子",
+          "instrument": "p",
+          "status": "出演",
+          "note": ""
+        },
+        {
+          "name": "磯部英貴",
+          "instrument": "b",
+          "status": "出演",
+          "note": ""
+        },
+        {
+          "name": "高橋延吉",
+          "instrument": "ds",
+          "status": "出演",
+          "note": ""
+        }
+      ],
+      "songs": [],
+      "tags": [],
+      "cost": "合計8280円／支払い5800円（原文の両方を保持）",
+      "raw": "2026.1.23 酔いどれ伯爵\n古谷享子(as) 大橋祐子(ｐ) 磯部英貴(b) 高橋延吉(ｄ)\nコロナビール　1000円シーバス　1200円\nミックスピザS  980円\nソーセージ盛り合わせ　1600円\nミュージックチャージ　3500円\n合計8280円\n\n\n支払い5800円、1万円で4200円お釣り"
+    }
+  ]
+}
