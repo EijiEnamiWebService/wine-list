@@ -1,4 +1,4 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#15314d"><meta name="format-detection" content="telephone=no"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="株価チャート"><title>株式チャート一覧｜PC・iPhone横画面対応</title><link rel="manifest" href="./manifest.webmanifest"><style>
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#15314d"><meta name="format-detection" content="telephone=no"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="株価チャート"><title>株式チャート一覧｜PC・iPhone横画面対応 v24</title><link rel="manifest" href="./manifest.webmanifest"><style>
 :root{font:14px/1.5 'Meiryo',system-ui,sans-serif;color:#193047;background:#eef3f7}*{box-sizing:border-box}body{margin:0}header{background:#15314d;color:white;padding:18px 3vw}h1{font-size:22px;margin:0}header p{margin:5px 0;color:#bdd3e7}.wrap{max-width:1860px;margin:auto;padding:16px 2vw}.panel{background:white;border:1px solid #d9e4ee;border-radius:10px;padding:14px;margin-bottom:14px}.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.controls input,.controls select{font:inherit;padding:9px;border-radius:6px;border:1px solid #bbcddd;min-width:0}.controls input{width:180px}button,.upload{font:inherit;padding:9px 13px;border:0;border-radius:6px;color:#fff;background:#17689d;cursor:pointer}button.alt,.upload{background:#e5eef5;color:#174468}button:disabled{opacity:.4;cursor:default}.note{font-size:12px;color:#617388;line-height:1.7;margin:9px 0 0}.note strong{color:#174468}.toolbar{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0;color:#475b70}.stock{background:white;border:1px solid #dce5ed;border-radius:10px;margin:0 0 16px;overflow:hidden}.stockhead{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:11px 14px;border-bottom:1px solid #e3eaf0}.stockhead b{font-size:16px}.sym,.date{color:#64748b;font-size:12px;margin-left:9px}.charts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:#dae3eb}.chart{background:white;min-width:0;padding:8px}.ctop{display:flex;justify-content:space-between;align-items:center;gap:3px;padding:2px 5px 6px;color:#354960;font-weight:600}.ctop small{font-weight:400;color:#738298}.chart canvas{display:block;width:100%;height:250px;border:1px solid #edf1f5;border-radius:5px}.status{text-align:center;color:#697f91;padding:35px 5px;font-size:12px}.error{color:#b44838}.foot{font-size:12px;color:#65758a;line-height:1.8;margin:15px 0}.tabs{display:flex;gap:5px;flex-wrap:wrap;margin:0 0 14px;border-bottom:2px solid #d7e3ed;padding:0 0 5px}.tab{background:#e6eff6;color:#234765;min-width:130px;font-size:12px}.tab[aria-selected="true"]{background:#153f68;color:white;font-weight:bold}.tab .n{font-size:11px;opacity:.8;padding-left:6px}.chartloading{min-height:250px}.sticky{position:sticky;top:0;z-index:4;background:#eef3f7;padding-top:8px}@media(max-width:580px){.tab{flex:1;min-width:140px}}.upload{display:inline-block;position:relative;cursor:pointer}.upload input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%}.small{padding:5px 9px;font-size:12px}.progress{font-size:12px;color:#5f7183;padding:7px 0}code{background:#eef3f6;padding:2px 4px;border-radius:3px}@media(max-width:950px){.charts{grid-template-columns:1fr}.chart canvas{height:270px}}@media(max-width:570px){.controls input{width:100%}.stockhead{align-items:flex-start}.chart canvas{height:240px}}
 .latestprice{font-size:15px;font-weight:700;color:#111;margin-left:12px;white-space:nowrap}.targetset{display:inline-flex;align-items:center;gap:5px;white-space:nowrap;margin-right:7px;font-size:12px;color:#354960}.targetset input{width:95px;padding:5px 6px;border:1px solid #adbed0;border-radius:5px;font:inherit;text-align:right}.targetset button{padding:5px 8px}.stockhead{flex-wrap:wrap}.stockhead>div:last-child{display:flex;align-items:center;flex-wrap:wrap;gap:4px}@media(max-width:750px){.latestprice{display:block;margin-left:0}}
 
@@ -177,7 +177,33 @@ button{touch-action:manipulation;}
   .eps-save{min-height:30px;font-size:11px;padding:4px 9px;margin-top:5px;}
 }
 
-</style></head><body><header><h1>株式チャート一覧 <small style="font-size:12px">v23</small></h1><p>日足・週足・月足 ｜ 最新終値・想定売却ライン・EPS 2022～2026年度実績・2027年度予想（出典付き） ｜ 日本株・米国株</p></header><main class="wrap"><section class="panel controls-panel">
+
+/* v24: compact EPS columns and numeric text without changing login, cloud sync or chart data. */
+.eps-line input.ep{font-size:9px;font-variant-numeric:tabular-nums;}
+@media (min-width:951px){
+  .eps-box{flex:0 0 118px;width:118px;padding-left:5px;padding-right:1px;}
+  .month-with-eps canvas{width:calc(100% - 125px);}
+  .eps-line{grid-template-columns:34px minmax(0,1fr) 20px;gap:2px;}
+  .eps-line input.ep{padding:3px 1px;}
+  .eps-type{font-size:9px;}
+}
+@media screen and (max-width:950px){
+  .eps-line input.ep{font-size:9px;}
+  .eps-line input.ep:focus{font-size:16px;} /* avoid zoom when editing in iOS Safari */
+}
+@media screen and (orientation:portrait) and (max-width:599px){
+  .eps-line{max-width:66.6667%;}
+}
+@media screen and (orientation:landscape) and (max-width:950px) and (max-height:600px) and (pointer:coarse){
+  /* EPS uses 1/3 of the monthly/EPS pair instead of 1/2: 2/3 of its former width. */
+  .month-with-eps{grid-template-columns:minmax(0,2fr) minmax(0,1fr);}
+  .eps-line{grid-template-columns:35px minmax(0,1fr) 19px;gap:2px;}
+  .eps-line input.ep{font-size:9px;padding:2px 1px;}
+  .eps-line input.ep:focus{font-size:16px;}
+  .eps-type{font-size:9px;}
+}
+
+</style></head><body><header><h1>株式チャート一覧 <small style="font-size:12px">v24</small></h1><p>日足・週足・月足 ｜ 最新終値・想定売却ライン・EPS 2022～2026年度実績・2027年度予想（出典付き） ｜ 日本株・米国株</p></header><main class="wrap"><section class="panel controls-panel">
 <div class="quicksearch"><input id="filter" placeholder="銘柄コード・名前で検索" aria-label="銘柄を検索" type="search" autocapitalize="off" autocomplete="off"></div>
 <details id="settings" class="tool-details"><summary>銘柄追加・データ管理</summary>
 <div class="tool-actions">
@@ -333,15 +359,15 @@ function sma(bars,n){let sum=0;const vals=[];for(let i=0;i<bars.length;i++){sum+
 function draw(canvas,bars,period,symbol){
  const rect=canvas.getBoundingClientRect(),w=Math.max(200,Math.round(rect.width)),h=Math.round(rect.height),dpr=window.devicePixelRatio||1;
  canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);const c=canvas.getContext('2d');c.scale(dpr,dpr);c.clearRect(0,0,w,h);
- const margin={left:10,right:59,top:15,bottom:28},volH=44,plotH=h-margin.top-margin.bottom-volH;
+ const margin={left:10,right:43,top:15,bottom:28},volH=44,plotH=h-margin.top-margin.bottom-volH;
  const UP='#ff0000',DOWN='#00aa00',AXIS='#000000',GRID='#edf1f5',VERTICAL_GRID='#cbd5df';
  // The axis is calendar-time based (not an index of available bars). Missing pre-IPO time remains empty.
  const endDate=new Date();endDate.setHours(0,0,0,0);const startDate=new Date(endDate);
  if(period==='D')startDate.setMonth(startDate.getMonth()-6);
  else if(period==='W')startDate.setFullYear(startDate.getFullYear()-2);
  else startDate.setFullYear(startDate.getFullYear()-5);
- const begin=startDate.getTime(),end=endDate.getTime()+86400000;const span=end-begin,plotW=w-margin.left-margin.right;
- const ts=t=>Date.parse(t+'T00:00:00Z');const X=t=>margin.left+((ts(t)-begin)/span)*plotW;
+ const begin=startDate.getTime(),end=endDate.getTime()+86400000;const span=end-begin;
+ const ts=t=>Date.parse(t+'T00:00:00Z');
  const data=bars.filter(b=>ts(b.t)>=begin&&ts(b.t)<=end);if(!data.length){c.fillStyle=AXIS;c.font='12px Meiryo';c.fillText('表示期間に価格データがありません',15,90);return}
  const target=saleTarget(symbol);
  const maxP=Math.max(...data.map(x=>x.h),...(target!==null?[target]:[])),minP=Math.min(...data.map(x=>x.l),...(target!==null?[target]:[]));
@@ -359,6 +385,14 @@ function draw(canvas,bars,period,symbol){
  const tickCount=Math.min(20,Math.round((hi-lo)/step));
  const decimals=Math.max(0,Math.min(8,-Math.floor(Math.log10(step))+((multiplier===2.5)?1:0)));
  const formatPrice=p=>Number(p.toFixed(decimals)).toLocaleString('ja-JP',{minimumFractionDigits:0,maximumFractionDigits:decimals});
+ // Reserve only the rendered tick/target width plus ~4px at the canvas edge (v23 used 59px unconditionally).
+ c.font='10px Meiryo, sans-serif';
+ let maxLabelW=0;
+ for(let i=0;i<=tickCount;i++)maxLabelW=Math.max(maxLabelW,c.measureText(formatPrice(lo+step*i)).width+5);
+ if(target!==null){c.font='bold 11px Meiryo, sans-serif';maxLabelW=Math.max(maxLabelW,c.measureText(formatQuote(target)).width+4)}
+ margin.right=Math.max(30,Math.ceil(maxLabelW+4));
+ const plotW=w-margin.left-margin.right;
+ const X=t=>margin.left+((ts(t)-begin)/span)*plotW;
  const Y=p=>margin.top+(hi-p)/(hi-lo)*plotH;
  c.font='10px Meiryo, sans-serif';c.textAlign='left';c.strokeStyle=GRID;c.fillStyle=AXIS;
  for(let i=0;i<=tickCount;i++){const p=lo+step*i,y=Y(p);c.beginPath();c.moveTo(margin.left,y);c.lineTo(w-margin.right+2,y);c.stroke();c.fillText(formatPrice(p),w-margin.right+5,y+3)}
