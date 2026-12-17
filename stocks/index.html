@@ -1,4 +1,4 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#15314d"><meta name="format-detection" content="telephone=no"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="株価チャート"><title>株式チャート一覧｜PC・iPhone横画面対応 v24</title><link rel="manifest" href="./manifest.webmanifest"><style>
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#15314d"><meta name="format-detection" content="telephone=no"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="株価チャート"><title>株式チャート一覧｜PC・iPhone横画面対応 v25</title><link rel="manifest" href="./manifest.webmanifest"><style>
 :root{font:14px/1.5 'Meiryo',system-ui,sans-serif;color:#193047;background:#eef3f7}*{box-sizing:border-box}body{margin:0}header{background:#15314d;color:white;padding:18px 3vw}h1{font-size:22px;margin:0}header p{margin:5px 0;color:#bdd3e7}.wrap{max-width:1860px;margin:auto;padding:16px 2vw}.panel{background:white;border:1px solid #d9e4ee;border-radius:10px;padding:14px;margin-bottom:14px}.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.controls input,.controls select{font:inherit;padding:9px;border-radius:6px;border:1px solid #bbcddd;min-width:0}.controls input{width:180px}button,.upload{font:inherit;padding:9px 13px;border:0;border-radius:6px;color:#fff;background:#17689d;cursor:pointer}button.alt,.upload{background:#e5eef5;color:#174468}button:disabled{opacity:.4;cursor:default}.note{font-size:12px;color:#617388;line-height:1.7;margin:9px 0 0}.note strong{color:#174468}.toolbar{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0;color:#475b70}.stock{background:white;border:1px solid #dce5ed;border-radius:10px;margin:0 0 16px;overflow:hidden}.stockhead{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:11px 14px;border-bottom:1px solid #e3eaf0}.stockhead b{font-size:16px}.sym,.date{color:#64748b;font-size:12px;margin-left:9px}.charts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:#dae3eb}.chart{background:white;min-width:0;padding:8px}.ctop{display:flex;justify-content:space-between;align-items:center;gap:3px;padding:2px 5px 6px;color:#354960;font-weight:600}.ctop small{font-weight:400;color:#738298}.chart canvas{display:block;width:100%;height:250px;border:1px solid #edf1f5;border-radius:5px}.status{text-align:center;color:#697f91;padding:35px 5px;font-size:12px}.error{color:#b44838}.foot{font-size:12px;color:#65758a;line-height:1.8;margin:15px 0}.tabs{display:flex;gap:5px;flex-wrap:wrap;margin:0 0 14px;border-bottom:2px solid #d7e3ed;padding:0 0 5px}.tab{background:#e6eff6;color:#234765;min-width:130px;font-size:12px}.tab[aria-selected="true"]{background:#153f68;color:white;font-weight:bold}.tab .n{font-size:11px;opacity:.8;padding-left:6px}.chartloading{min-height:250px}.sticky{position:sticky;top:0;z-index:4;background:#eef3f7;padding-top:8px}@media(max-width:580px){.tab{flex:1;min-width:140px}}.upload{display:inline-block;position:relative;cursor:pointer}.upload input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%}.small{padding:5px 9px;font-size:12px}.progress{font-size:12px;color:#5f7183;padding:7px 0}code{background:#eef3f6;padding:2px 4px;border-radius:3px}@media(max-width:950px){.charts{grid-template-columns:1fr}.chart canvas{height:270px}}@media(max-width:570px){.controls input{width:100%}.stockhead{align-items:flex-start}.chart canvas{height:240px}}
 .latestprice{font-size:15px;font-weight:700;color:#111;margin-left:12px;white-space:nowrap}.targetset{display:inline-flex;align-items:center;gap:5px;white-space:nowrap;margin-right:7px;font-size:12px;color:#354960}.targetset input{width:95px;padding:5px 6px;border:1px solid #adbed0;border-radius:5px;font:inherit;text-align:right}.targetset button{padding:5px 8px}.stockhead{flex-wrap:wrap}.stockhead>div:last-child{display:flex;align-items:center;flex-wrap:wrap;gap:4px}@media(max-width:750px){.latestprice{display:block;margin-left:0}}
 
@@ -203,7 +203,24 @@ button{touch-action:manipulation;}
   .eps-type{font-size:9px;}
 }
 
-</style></head><body><header><h1>株式チャート一覧 <small style="font-size:12px">v24</small></h1><p>日足・週足・月足 ｜ 最新終値・想定売却ライン・EPS 2022～2026年度実績・2027年度予想（出典付き） ｜ 日本株・米国株</p></header><main class="wrap"><section class="panel controls-panel">
+
+/* v25: three identical chart widths on iPhone landscape, same compact EPS,
+   no wrap between target reset and TradingView, and non-sticky category tabs. */
+.sticky{position:static;top:auto;z-index:auto;}
+@media screen and (orientation:landscape) and (max-width:950px) and (max-height:600px) and (pointer:coarse){
+  .charts{
+    /* All candle canvases receive one equal-width track; EPS has its own compact track. */
+    grid-template-columns:repeat(3,minmax(185px,1fr)) clamp(115px,16vw,155px);
+  }
+  .charts > .chart:last-child{grid-column:span 2;}
+  .month-with-eps{
+    grid-template-columns:minmax(0,1fr) clamp(115px,16vw,155px);
+    gap:1px;
+  }
+  .stockhead > div:last-child{flex-wrap:wrap;}
+  .stockhead .targetset{width:auto;flex-wrap:nowrap;white-space:nowrap;}
+}
+</style></head><body><header><h1>株式チャート一覧 <small style="font-size:12px">v25</small></h1><p>日足・週足・月足 ｜ 最新終値・想定売却ライン・EPS 2022～2026年度実績・2027年度予想（出典付き） ｜ 日本株・米国株</p></header><main class="wrap"><section class="panel controls-panel">
 <div class="quicksearch"><input id="filter" placeholder="銘柄コード・名前で検索" aria-label="銘柄を検索" type="search" autocapitalize="off" autocomplete="off"></div>
 <details id="settings" class="tool-details"><summary>銘柄追加・データ管理</summary>
 <div class="tool-actions">
