@@ -1,0 +1,10 @@
+{
+  "name": "株式チャート一覧",
+  "short_name": "株価チャート",
+  "description": "国内株・米国株のチャート、EPS、想定売却ラインを一覧表示",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eef3f7",
+  "theme_color": "#15314d"
+}
